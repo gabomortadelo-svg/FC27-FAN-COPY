@@ -1,0 +1,6 @@
+{
+  "name": "FC 27 — Fútbol 3D Monumental",
+  "description": "Simulador de fútbol 3D 11 vs 11 con motor WebGL/Three.js, shaders GLSL de césped, estadio monumental, animación procedural IK, física Magnus y menús completos estilo FC 27.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
